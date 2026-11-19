@@ -2,6 +2,24 @@
 
 > **PROXY: Democratic primary-ballot share, not official party registration (SC has no party registration).** **\*2026 figures are unofficial.** Governor race only; these pages measure a pattern and make no claim about intent, fraud or cause.
 
+## South Carolina equation (final, fitted)
+
+These are the equations South Carolina actually uses, fit by least squares across all 46 counties from South Carolina data only. *PROXY: Democratic primary-ballot share, not official party registration (SC has no party registration).*
+
+**South Carolina reverse-factoring equation (2022 → 2026\*):**
+
+**ΔG = +7.07 + 1.019 × (primary proxy drop)**
+
+- **Constant:** +7.07 points (SE 0.37), the statewide rise in Democratic vote share once the proxy change is taken out.
+- **Multiplier:** 1.019 (SE 0.031) per point of proxy drop.
+- **Primary proxy drop** = P(2022) − P(2026\*), in percentage points. A county whose Democratic primary share fell has a positive drop; a county whose share rose has a negative drop.
+- Fit: n = 46, R² 0.961, residual SE 2.15 points.
+
+**South Carolina forward equations (G from the proxy, by year):**
+
+- **2022:** G = +24.03 −59.93 × (P ÷ 100) (R² 0.880)
+- **2026\*:** G = +20.35 −42.80 × (P ÷ 100) (R² 0.808)
+
 ## The equation
 
 - **S** (Democratic vote share) = Democratic governor votes ÷ total ballots cast (SEC county turnout) × 100
