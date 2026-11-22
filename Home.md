@@ -6,6 +6,8 @@ Method developed by Morissa Benson (CD3 Vice Chair, Nebraska GOP), from her [Ced
 
 ## Contents
 
+New here? Read the [README: Start Here](README) first.
+
 Start with the Cedar County audit in Nebraska, where the method began.
 
 1. [Cedar County Audit](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit) (Nebraska wiki): where the method started
@@ -13,6 +15,7 @@ Start with the Cedar County audit in Nebraska, where the method began.
 3. [Bottom-Up Reverse Math](Reverse-Math): Allendale → the six largest counties → all 46 counties, solved backward for implied extra votes
 4. [Locked South Carolina Formula](Locked-South-Carolina-Formula): the equation, the proxy, a blank template, the SC-only constants
 5. [Graphs](Graphs): eight charts
+6. [South Carolina County PDF Information](South-Carolina-County-PDF-Information): the 46-county data PDF and what its columns mean
 
 ## Statewide at a glance
 
